@@ -1,18 +1,18 @@
 {
-    "version": "0.9.3",
+    "version": "0.9.6",
     "description": "Command-line DNS client with colourful output, DoT, DoH and JSON",
     "homepage": "https://github.com/l1a/dog",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/l1a/dog/releases/download/v0.9.3/dog-v0.9.3-windows-x86_64.zip",
-            "hash": "809f9182c84ea16edba0cd6d2dbaac493ca623918bfb2d360d95302cff481c8d",
-            "extract_dir": "dog-v0.9.3-windows-x86_64"
+            "url": "https://github.com/l1a/dog/releases/download/v0.9.6/dog-v0.9.6-windows-x86_64.zip",
+            "hash": "be6817da50fd89edda3eaa33903672f19730cb7f7fe8a3a99604598bdca28f47",
+            "extract_dir": "dog-v0.9.6-windows-x86_64"
         },
         "arm64": {
-            "url": "https://github.com/l1a/dog/releases/download/v0.9.3/dog-v0.9.3-windows-aarch64.zip",
-            "hash": "38151e5cc56311640fc865253528b51a8dcfb8981eac709337a46d1829dd58d2",
-            "extract_dir": "dog-v0.9.3-windows-aarch64"
+            "url": "https://github.com/l1a/dog/releases/download/v0.9.6/dog-v0.9.6-windows-aarch64.zip",
+            "hash": "8688182b353490749651fbfc6858ea02c42b1431ade953be7161ed5653977381",
+            "extract_dir": "dog-v0.9.6-windows-aarch64"
         }
     },
     "bin": "bin\\dog.exe",
